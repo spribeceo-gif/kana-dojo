@@ -528,6 +528,12 @@
     "meaning": "With unwavering determination and focus, even impossible tasks can be achieved"
   },
   {
+    "japanese": "魚心あれば水心",
+    "romaji": "Uogokoro areba mizugokoro",
+    "english": "If fish has heart, water has heart",
+    "meaning": "Good intentions are reciprocated"
+  },
+  {
     "japanese": "二兎を追う者は一兎をも得ず",
     "romaji": "Nito o ou mono wa ittoto mo ezu",
     "english": "He who chases two rabbits catches neither",
@@ -550,5 +556,5 @@
   "romaji": "Saru mo ki kara ochiru",
   "english": "Even monkeys fall from trees",
   "meaning": "Experts can make mistakes"
- }
+  }
 ]
