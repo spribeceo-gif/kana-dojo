@@ -408,3 +408,9 @@
     "secondaryColor": "oklch(35.0% 0.020 260.0 / 1)"
   }
 ]
+,{
+  "id": "calligraphy-ink",
+  "backgroundColor": "oklch(96.0% 0.008 85.0 / 1)",
+  "mainColor": "oklch(20.0% 0.015 270.0 / 1)",
+  "secondaryColor": "oklch(45.0% 0.025 260.0 / 1)"
+}]
