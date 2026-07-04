@@ -643,25 +643,11 @@
   "anime": "Code Geass: Lelouch of the Rebellion",
   "character": "Lelouch vi Britannia"
 },
-  {
-  "japanese": "守るものがある限り、俺は負けない",
-  "romaji": "Mamoru mono ga aru kagiri, ore wa makenai",
-  "english": "As long as I have something to protect, I won't lose. (alt wording 43)",
-  "anime": "Bleach",
-  "character": "Ichigo Kurosaki"
-},
-  {
-  "japanese": "守るものがある限り、俺は負けない",
-  "romaji": "Mamoru mono ga aru kagiri, ore wa makenai",
-  "english": "As long as I have something to protect, I won't lose.",
-  "anime": "Bleach",
-  "character": "Ichigo Kurosaki"
-},
-  {
-  "japanese": "真実を語ることが残酷であるならば、嘘をつくことは間違いなく優しさの行為に違いない。つまり、優しさとは嘘なのだ。",
-  "romaji": "Shinjitsu o kataru koto ga zankokudearunaraba, usowotsuku koto wa machigainaku yasashi-sa no kōi ni chigainai. Tsumari, yasashi Sato wa usona noda.",
-  "english": "If to be truthful is to be cruel, then lying must surely be an act of kindness. And so, kindness is a lie.",
-  "anime": "My Teen Romantic Comedy SNAFU",
-  "character": "Hikigaya Hachiman"
+{
+  "japanese": "俺は海賊王になる！",
+  "romaji": "Ore wa kaizoku ou ni naru!",
+  "english": "I'm gonna be King of the Pirates!",
+  "anime": "One Piece",
+  "character": "Monkey D. Luffy"
 }
 ]
