@@ -570,9 +570,9 @@
     "secondaryColor": "oklch(65.0% 0.170 15.0 / 1)"
   },
   {
-  "id": "robot-anime",
-  "backgroundColor": "...",
-  "mainColor": "...",
-  "secondaryColor": "..."
+    "id": "morning-fog",
+    "backgroundColor": "oklch(22.0% 0.010 240.0 / 1)",
+    "mainColor": "oklch(78.0% 0.030 220.0 / 1)",
+    "secondaryColor": "oklch(65.0% 0.040 260.0 / 1)"
   }
 ]
